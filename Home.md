@@ -6,8 +6,6 @@ The data that TwoRavens used all comes from Dataverse. So we are trying to devel
 
 More detail information you can find below:
 
-- [README](https://github.com/FoxerLee/TwoRavens-Backend/blob/master/README.md)
-
 - [Requirement Specification](https://github.com/FoxerLee/TwoRavens-Backend/blob/master/Document/Dataverse%E9%9C%80%E6%B1%82%E8%A7%84%E7%BA%A6/Requirement%20Specification.md)
 
 - [High-Level Design](https://github.com/FoxerLee/TwoRavens-Backend/blob/master/Document/Dataverse%E6%A6%82%E8%A6%81%E8%AE%BE%E8%AE%A1%E8%A7%84%E7%BA%A6/High%20Level%20Design.md)
